@@ -1,0 +1,69 @@
+THERMAL IMAGING REPORT
+Property: Green Valley Residential Complex, Block C
+Inspection Date: March 5, 2025
+Thermal Technician: Priya Subramaniam
+Instrument: FLIR E85 Thermal Camera
+Emissivity Setting: 0.95
+Report ID: THERM-2025-0305-GV
+
+=== THERMAL SCAN SUMMARY ===
+Thermal imaging was performed in conjunction with a visual inspection.
+Ambient Temperature at time of scan: 28°C
+All temperature readings in degrees Celsius (°C).
+
+=== AREA-WISE THERMAL FINDINGS ===
+
+--- Roof / Terrace ---
+Image Ref: THERM-001 [Thermal image showing temperature gradient across roof slab]
+- Eastern roof section: Surface temperature 41°C vs adjacent area at 34°C.
+  Delta T: +7°C – Indicates trapped moisture beneath waterproofing membrane.
+- Near parapet wall: Temperature reads 38°C (expected ~33°C). Possible subsurface water.
+- Water tank base area: 36°C consistent – no anomaly detected.
+
+Image Ref: THERM-002 [Thermal image of parapet wall]
+- Parapet wall top surface shows irregular warm band 35–39°C indicating moisture ingress.
+
+--- External Walls (North Facade) ---
+Image Ref: THERM-003 [North wall 2nd–3rd floor thermal scan]
+- Efflorescence zones coincide with cooler patches: 29–31°C vs 33°C expected.
+  This is consistent with active moisture movement through the wall.
+- No hot spots indicating electrical faults.
+
+--- External Walls (East Facade) ---
+Image Ref: THERM-004 [East facade 3rd floor crack zones]
+- Diagonal crack areas: 30°C at crack vs 33–34°C surrounding surface.
+  Cool differential suggests moisture infiltration through crack channels.
+- Base of wall (rising damp suspect zone): 27–29°C – significantly cooler than ambient,
+  confirming active capillary moisture rise.
+
+--- Internal Corridor (Ground Floor) ---
+Image Ref: THERM-005 [Corridor ceiling near Entry Gate 2]
+- Bulging plaster zone: 31°C vs ceiling average 34°C. Cool zone = trapped moisture.
+- Electrical conduit area: 34°C – within normal range, no thermal anomaly.
+
+--- Unit 3B Bedroom Ceiling ---
+Image Ref: THERM-006 [Unit 3B bedroom ceiling]
+- Water stain zone: 30°C vs rest of ceiling at 34°C. Confirms active moisture seepage.
+- Rate of seepage appears moderate based on delta T of 4°C.
+
+--- Unit 4B Bathroom ---
+Image Ref: THERM-007 [Unit 4B bathroom floor-wall junction]
+- Floor-wall junction: 28°C. Surrounding tiles: 33°C. Delta T: 5°C.
+  Significant moisture confirmed at junction – likely pipe leak or slab seepage.
+- No hot spots found (ruling out electrical cause).
+
+--- Electrical Room (Basement) ---
+Image Ref: THERM-008 [Basement electrical room south wall]
+- South wall: 26–28°C vs expected 30–31°C. Sustained cool zone = continuous moisture ingress.
+- DB Board surface: 31°C – within acceptable range. No overheating.
+- Floor accumulation zone: 25°C – standing water suspected.
+
+=== ANOMALIES NOT MATCHING VISUAL REPORT ===
+- Unit 5A (not visually inspected): Thermal scan of exterior wall of Unit 5A shows a significant
+  cool patch (27°C vs 33°C) on the north-facing wall, consistent with moisture. This aligns with
+  the resident's complaint of coolness. Recommend detailed inspection.
+
+=== THERMAL TECHNICIAN NOTES ===
+- All scans taken in late afternoon for optimal delta T.
+- Results are indicative; destructive testing required for confirmation in high-severity zones.
+- THERM-001 and THERM-007 show highest concern levels.

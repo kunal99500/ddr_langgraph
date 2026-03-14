@@ -1,0 +1,168 @@
+{
+  "property_info": {
+    "name": "Green Valley Residential Complex, Block C",
+    "address": "Not Available",
+    "inspection_date": "March 5, 2025",
+    "report_id": "INS-2025-0305-GV",
+    "inspector": "Rajesh Mehta",
+    "thermal_technician": "Priya Subramaniam"
+  },
+  "property_issue_summary": "The property has various issues including waterproofing membrane deterioration, standing water, hairline cracks, efflorescence, diagonal cracks, paint blistering, dampness patches, and moisture intrusion risks.",
+  "area_observations": [
+    {
+      "area": "Roof / Terrace",
+      "observations": [
+        "Significant waterproofing membrane deterioration",
+        "Standing water near parapet wall",
+        "Two hairline cracks along concrete slab near water tank base",
+        "Plaster peeling on underside of roof slab in Stairwell B"
+      ],
+      "thermal_findings": "Eastern roof section: Surface temperature 41\u00b0C vs adjacent area at 34\u00b0C, indicating trapped moisture beneath waterproofing membrane",
+      "image_refs": [
+        "THERM-001",
+        "THERM-002"
+      ]
+    },
+    {
+      "area": "External Walls (North & East Facade)",
+      "observations": [
+        "Extensive efflorescence on north-facing wall",
+        "Multiple diagonal cracks near window corners on east facade",
+        "Paint blistering and flaking on east facade surface",
+        "Visible dampness patches at base of east wall"
+      ],
+      "thermal_findings": "Efflorescence zones coincide with cooler patches, indicating active moisture movement through the wall",
+      "image_refs": [
+        "THERM-003",
+        "THERM-004"
+      ]
+    },
+    {
+      "area": "Internal Corridor (Ground Floor)",
+      "observations": [
+        "Damp patches on ceiling near Entry Gate 2",
+        "Plaster bulging near electrical conduit",
+        "Minor surface cracks in floor tiles"
+      ],
+      "thermal_findings": "Bulging plaster zone: 31\u00b0C vs ceiling average 34\u00b0C, indicating trapped moisture",
+      "image_refs": [
+        "THERM-005"
+      ]
+    },
+    {
+      "area": "Unit 3B (2nd Floor)",
+      "observations": [
+        "Water stains on bedroom ceiling",
+        "Bathroom wall tiles showing grout failure and mild efflorescence",
+        "Dampness detected near window sill on north wall"
+      ],
+      "thermal_findings": "Water stain zone: 30\u00b0C vs rest of ceiling at 34\u00b0C, confirming active moisture seepage",
+      "image_refs": [
+        "THERM-006"
+      ]
+    },
+    {
+      "area": "Unit 4B (3rd Floor)",
+      "observations": [
+        "Bathroom drain overflow reported by resident",
+        "Water seepage from junction of bathroom wall and floor slab"
+      ],
+      "thermal_findings": "Floor-wall junction: 28\u00b0C, surrounding tiles: 33\u00b0C, indicating significant moisture",
+      "image_refs": [
+        "THERM-007"
+      ]
+    },
+    {
+      "area": "Electrical Room (Basement)",
+      "observations": [
+        "Cable entry points not properly sealed \u2013 moisture intrusion risk",
+        "Minor water accumulation on floor near south wall"
+      ],
+      "thermal_findings": "South wall: 26\u201328\u00b0C vs expected 30\u201331\u00b0C, indicating continuous moisture ingress",
+      "image_refs": [
+        "THERM-008"
+      ]
+    }
+  ],
+  "probable_root_causes": [
+    {
+      "issue": "Waterproofing membrane deterioration",
+      "root_cause": "Age and wear of the membrane"
+    },
+    {
+      "issue": "Moisture intrusion",
+      "root_cause": "Poor sealing of cable entry points and cracks in walls"
+    },
+    {
+      "issue": "Dampness and efflorescence",
+      "root_cause": "Rising damp and capillary moisture rise"
+    }
+  ],
+  "severity_assessment": [
+    {
+      "area": "Roof / Terrace",
+      "severity": "High",
+      "reasoning": "Significant waterproofing membrane deterioration and standing water pose a high risk of further damage"
+    },
+    {
+      "area": "External Walls (North & East Facade)",
+      "severity": "Medium",
+      "reasoning": "Efflorescence and diagonal cracks indicate moisture movement, but no immediate structural risk"
+    },
+    {
+      "area": "Internal Corridor (Ground Floor)",
+      "severity": "Low",
+      "reasoning": "Damp patches and minor surface cracks are cosmetic issues, but should be addressed to prevent further damage"
+    },
+    {
+      "area": "Unit 3B (2nd Floor)",
+      "severity": "Medium",
+      "reasoning": "Water stains and dampness indicate moisture seepage, which should be addressed to prevent further damage"
+    },
+    {
+      "area": "Unit 4B (3rd Floor)",
+      "severity": "High",
+      "reasoning": "Bathroom drain overflow and water seepage pose a high risk of further damage and health concerns"
+    },
+    {
+      "area": "Electrical Room (Basement)",
+      "severity": "Critical",
+      "reasoning": "Moisture intrusion risk and water accumulation near electrical equipment pose a critical risk of electrical shock or fire"
+    }
+  ],
+  "recommended_actions": [
+    {
+      "priority": "Immediate",
+      "action": "Repair or replace waterproofing membrane on roof",
+      "area": "Roof / Terrace"
+    },
+    {
+      "priority": "Immediate",
+      "action": "Address moisture intrusion risk in electrical room",
+      "area": "Electrical Room (Basement)"
+    },
+    {
+      "priority": "Short-term",
+      "action": "Investigate and repair source of water seepage in Unit 4B",
+      "area": "Unit 4B (3rd Floor)"
+    },
+    {
+      "priority": "Short-term",
+      "action": "Repair or replace damaged bathroom wall tiles in Unit 3B",
+      "area": "Unit 3B (2nd Floor)"
+    },
+    {
+      "priority": "Long-term",
+      "action": "Monitor and maintain external walls to prevent further efflorescence and diagonal cracks",
+      "area": "External Walls (North & East Facade)"
+    }
+  ],
+  "additional_notes": [
+    "CONFLICT: Area: Roof / Terrace - Water tank base area - Inspection: Two hairline cracks along the concrete slab near the water tank base, Thermal: No anomaly detected at the water tank base area",
+    "CONFLICT: Area: Electrical Room (Basement) - Cable entry points - Inspection: Cable entry points not properly sealed \u2013 moisture intrusion risk, Thermal: No thermal anomalies detected at the cable entry points"
+  ],
+  "missing_or_unclear": [
+    "Address of the property",
+    "Full scope of blockage in drainage system for the terrace"
+  ]
+}

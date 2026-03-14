@@ -1,0 +1,51 @@
+SITE INSPECTION REPORT
+Property: Green Valley Residential Complex, Block C
+Inspection Date: March 5, 2025
+Inspector: Rajesh Mehta
+Report ID: INS-2025-0305-GV
+
+=== GENERAL PROPERTY OVERVIEW ===
+The property is a 4-storey residential building approximately 12 years old.
+Total area inspected: ~3200 sq ft (common areas + 6 units)
+Weather during inspection: Clear, 28°C ambient temperature
+
+=== AREA-WISE OBSERVATIONS ===
+
+--- Roof / Terrace ---
+1. Significant waterproofing membrane deterioration observed across the eastern section (~30 sq ft).
+2. Standing water found near the parapet wall due to blocked drainage outlet.
+3. Two hairline cracks along the concrete slab near the water tank base.
+4. Plaster peeling noticed on the underside of the roof slab in Stairwell B.
+
+--- External Walls (North & East Facade) ---
+1. Extensive efflorescence (salt deposits) on the north-facing wall between 2nd and 3rd floor windows.
+2. Multiple diagonal cracks (approx. 3–5mm width) near window corners on the 3rd floor east facade.
+3. Paint blistering and flaking on 60% of the east facade surface.
+4. Visible dampness patches at the base of the east wall – possible rising damp.
+
+--- Internal Corridor (Ground Floor) ---
+1. Damp patches observed on the ceiling of the ground-floor corridor near Entry Gate 2.
+2. Plaster bulging (approx. 0.5m x 0.4m) near electrical conduit on the corridor ceiling.
+3. Minor surface cracks in the floor tiles at the centre of the corridor.
+
+--- Unit 3B (2nd Floor) ===
+1. Water stains on the bedroom ceiling – possible seepage from Unit 4B above.
+2. Bathroom wall tiles showing grout failure and mild efflorescence.
+3. Dampness detected near the window sill on the north wall.
+4. No structural cracks observed inside the unit.
+
+--- Unit 4B (3rd Floor) ---
+1. Bathroom drain overflow reported by resident – partial blockage suspected.
+2. Water seepage from the junction of the bathroom wall and floor slab.
+3. Ceiling in the living room is intact with no visible issues.
+
+--- Electrical Room (Basement) ---
+1. Cable entry points not properly sealed – moisture intrusion risk.
+2. Minor water accumulation on the floor near the south wall.
+3. No active electrical faults observed during inspection, but moisture proximity to DB board is a concern.
+
+=== INSPECTOR NOTES ===
+- All observations above are visual. No invasive testing was performed.
+- Thermal imaging was conducted separately and findings are in the Thermal Report.
+- Resident of Unit 5A reported unusual wall coolness during evenings but no inspection was conducted on that unit this visit.
+- Drainage system for the terrace was partially blocked; full scope of blockage not determined.
